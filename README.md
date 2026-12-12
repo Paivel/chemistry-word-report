@@ -23,7 +23,7 @@ The plugin was developed for the Chemistry Lab Notebook for Obsidian vault but c
 
 ## Installation
 
-The plugin is not yet listed in the Obsidian Community Plugins directory; until it is, install it manually.
+Install it from the Obsidian Community Plugins directory ([chemistry-word-report](https://community.obsidian.md/plugins/chemistry-word-report)): in Obsidian, **Settings → Community plugins → Browse**, search for *Chemistry Word Report*, then **Install** and **Enable**.
 
 Manual installation: download `main.js`, `manifest.json`, and `styles.css` from the latest GitHub release of this repository, place them in `<vault>/.obsidian/plugins/chemistry-word-report/`, restart Obsidian, and enable the plugin under **Community plugins**.
 
