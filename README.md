@@ -8,6 +8,10 @@ Report generation runs entirely inside Obsidian. Python, Microsoft Word, a separ
 
 The plugin was developed for the Chemistry Lab Notebook for Obsidian vault but can be used in any vault whose reaction notes store data in Dataview inline fields.
 
+![A note with a Dataview table that lists the reaction notes for the report (links, structure pictures, compound numbers, yields, NMR and mass IDs)](docs/table.png)
+
+![The Generate chemistry Word report window: the source of the notes, the editable text formula with [[field]] placeholders and the available fields](docs/dialog.png)
+
 ![One compound of the generated Supporting Information draft: name, structure, procedure with mass and yield, 1H and 13C NMR and HRMS data in journal style](docs/si-entry.png)
 
 ## Requirements
