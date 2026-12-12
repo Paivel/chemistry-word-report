@@ -1,6 +1,6 @@
 # Chemistry Word Report
 
-*Written for [Chemistry Lab Notebook for Obsidian](https://github.com/Paivel/chemistry-lab-notebook-for-obsidian), a vault for organic-chemistry lab notebooks.*
+*Written for [Chemistry Lab Notebook for Obsidian](https://github.com/Paivel/chemistry-lab-notebook-for-obsidian), a vault for organic-chemistry lab notebooks. To start a notebook, download the whole vault: besides this plugin it brings the templates, the other plugins and their settings. The plugin then updates from the Community Plugins directory. Install it on its own only if you do not need the rest of the notebook.*
 
 An Obsidian desktop plugin that turns reaction notes listed in a Dataview table into an editable Word (DOCX) draft of chemistry Supporting Information: compound names, structure images, yields, and NMR/HRMS data formatted in ACS style.
 
@@ -23,7 +23,9 @@ The plugin was developed for the Chemistry Lab Notebook for Obsidian vault but c
 
 ## Installation
 
-Install it from the Obsidian Community Plugins directory ([chemistry-word-report](https://community.obsidian.md/plugins/chemistry-word-report)): in Obsidian, **Settings → Community plugins → Browse**, search for *Chemistry Word Report*, then **Install** and **Enable**.
+For a new notebook, download the whole [Chemistry Lab Notebook for Obsidian](https://github.com/Paivel/chemistry-lab-notebook-for-obsidian#installation) vault: the plugin comes set up there, together with the templates, Dataview and the other plugins it works with. Later versions come from the Community Plugins directory: **Settings → Community plugins → Check for updates**.
+
+Install the plugin on its own only if you do not need the rest of the notebook, for example in another vault: from the directory ([chemistry-word-report](https://community.obsidian.md/plugins/chemistry-word-report)), in Obsidian **Settings → Community plugins → Browse**, search for *Chemistry Word Report*, then **Install** and **Enable**.
 
 Manual installation: download `main.js`, `manifest.json`, and `styles.css` from the latest GitHub release of this repository, place them in `<vault>/.obsidian/plugins/chemistry-word-report/`, restart Obsidian, and enable the plugin under **Community plugins**.
 
