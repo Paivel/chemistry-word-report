@@ -1,3 +1,7 @@
+// docx 9.6.1, UMD build (https://github.com/dolanmiu/docx, MIT), modified for Chemistry Word Report:
+// in the bundled "immediate" and "setimmediate" packages the Internet Explorer path that schedules through a
+// <script> element is removed (the setTimeout fallback is used instead; Electron never reaches it), and
+// setImmediate refuses string callbacks instead of compiling them into code. Nothing else is changed.
 (function(global2, factory) {
   typeof exports === "object" && typeof module !== "undefined" ? factory(exports) : typeof define === "function" && define.amd ? define(["exports"], factory) : (global2 = typeof globalThis !== "undefined" ? globalThis : global2 || self, factory(global2.docx = {}));
 })(this, (function(exports2) {
@@ -19928,12 +19932,7 @@ var __async = (__this, __arguments, generator) => {
               s.observe(a, { characterData: true }), r = function() {
                 a.data = i = ++i % 2;
               };
-            } else if (t2.setImmediate || void 0 === t2.MessageChannel) r = "document" in t2 && "onreadystatechange" in t2.document.createElement("script") ? function() {
-              var e3 = t2.document.createElement("script");
-              e3.onreadystatechange = function() {
-                u(), e3.onreadystatechange = null, e3.parentNode.removeChild(e3), e3 = null;
-              }, t2.document.documentElement.appendChild(e3);
-            } : function() {
+            } else if (t2.setImmediate || void 0 === t2.MessageChannel) r = function() {
               setTimeout(u, 0);
             };
             else {
@@ -21145,15 +21144,10 @@ var __async = (__this, __arguments, generator) => {
                   c(e4.data);
                 }, function(e4) {
                   t2.port2.postMessage(e4);
-                }) : l && "onreadystatechange" in l.createElement("script") ? (s = l.documentElement, function(e4) {
-                  var t3 = l.createElement("script");
-                  t3.onreadystatechange = function() {
-                    c(e4), t3.onreadystatechange = null, s.removeChild(t3), t3 = null;
-                  }, s.appendChild(t3);
                 }) : function(e4) {
                   setTimeout(c, 0, e4);
                 }, e3.setImmediate = function(e4) {
-                  "function" != typeof e4 && (e4 = new Function("" + e4));
+                  if ("function" != typeof e4) throw new TypeError("setImmediate: the callback must be a function");
                   for (var t3 = new Array(arguments.length - 1), r3 = 0; r3 < t3.length; r3++) t3[r3] = arguments[r3 + 1];
                   var n2 = { callback: e4, args: t3 };
                   return h[o] = n2, i(o), o++;

@@ -28,7 +28,7 @@ SOFTWARE.
 
 ## Libraries bundled with docx
 
-The plugin's `main.js` includes the UMD build published by the docx project (the unmodified file is kept as `src/vendor/docx.cjs` in the plugin source repository). It bundles docx's runtime dependencies and browser polyfills for Node.js built-ins. These libraries are listed below with their license texts.
+The plugin's `main.js` includes the UMD build published by the docx project, kept as `src/vendor/docx.cjs` with two small changes (since plugin version 1.2.6): in the bundled `immediate` and `setimmediate` packages the Internet Explorer code path that schedules work through a `<script>` element is removed (the `setTimeout` fallback is used instead; Obsidian's Electron never reaches that path), and `setImmediate` refuses string callbacks instead of compiling them into code. The changes are described at the top of the file; nothing else is modified. It bundles docx's runtime dependencies and browser polyfills for Node.js built-ins. These libraries are listed below with their license texts.
 
 | Library | License | Upstream |
 | --- | --- | --- |

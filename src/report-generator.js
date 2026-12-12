@@ -662,7 +662,7 @@ function readImageDimensions(buffer, type) {
         }
       }
     }
-  } catch (_) {
+  } catch {
     // Use a safe fallback size below.
   }
   return { width: 400, height: 300 };
@@ -676,7 +676,7 @@ function imageParagraph(imagePath, options = {}) {
   if (typeof options.getImageSize === "function") {
     try {
       dimensions = options.getImageSize(imagePath);
-    } catch (_) {
+    } catch {
       dimensions = null;
     }
   }
@@ -709,7 +709,7 @@ async function createWordReport(dataList, outputFolder, imageResolver, textFormu
       if (imagePath) {
         try {
           children.push(imageParagraph(imagePath, options));
-        } catch (_) {
+        } catch {
           missingImages.push(data.pic);
         }
       } else {

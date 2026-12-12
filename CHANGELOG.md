@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.6 — 2026-12-12
+After the review in the Obsidian community directory, which stopped 1.2.5 with an error ("code creates script elements at runtime"). Reports are unchanged.
+- The bundled docx library (`src/vendor/docx.cjs`): the Internet Explorer path of its `immediate` and `setimmediate` packages that schedules work through a `<script>` element is removed (the `setTimeout` fallback is used; Obsidian never reached that path), and `setImmediate` no longer compiles string callbacks into code. Listed in THIRD_PARTY_LICENSES.md.
+- Unused error variables removed.
+
 ## 1.2.5 — 2026-12-12
 Prepared for the Obsidian community directory (its warnings); reports are unchanged.
 - Regular expressions without unnecessary escapes; an empty NMR/HRMS section is marked internally with a private-use character instead of a NUL character.
